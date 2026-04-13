@@ -15,5 +15,15 @@ public class StudentResult {
 		System.out.println("Marks: "+marks);
 		System.out.println("Grade: "+grade);
 		System.out.println("Message: Result Build Successful");
+		
+		int totalMarks=500;
+		String status;
+		if(marks>=50) {
+			status="Pass";
+		}else {
+			status="Fail";
+		}
+		System.out.println("Total Marks: "+totalMarks);
+		System.out.println("Result Status: "+status);
 	}
 }
